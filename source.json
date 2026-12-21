@@ -1,0 +1,100 @@
+{
+  "name": "萤火虫儿童 App 合集源",
+  "identifier": "cn.firefly.apps.source",
+  "subtitle": "宝宝快看 · 水果切切切 · 神奇手电筒（iPhone & iPad）",
+  "description": "王震个人开发的儿童启蒙与互动游戏 iOS / iPadOS 合集源：一个源同时管理《神奇手电筒》《宝宝快看》《水果切切切》，支持 AltStore 一键安装与自动更新。",
+  "iconURL": "https://raw.githubusercontent.com/thebigboy/firefly-ios-releases/main/icon.png",
+  "headerURL": "https://raw.githubusercontent.com/thebigboy/firefly-ios-releases/main/icon.png",
+  "tintColor": "#FFD166",
+  "apps": [
+    {
+      "name": "神奇手电筒",
+      "bundleIdentifier": "cn.firefly.MagicFlashlight",
+      "developerName": "王震",
+      "subtitle": "实体手电筒开关互动 · 10大绘本场景 · 中英双语启蒙",
+      "localizedDescription": "专为婴幼儿打造的绘本风手电筒探险游戏！内置实体手电筒与可拨动开关、真实光束、10大厚涂绘本场景（卧室/森林/车库/果园/海底/农场/厨房/音乐室/浴室/我家客厅）、35+拟声词音效、八音盒助眠音乐、我家寻宝照片与家长录音定制，完美适配 iPhone 与 iPad 横屏。",
+      "iconURL": "https://raw.githubusercontent.com/thebigboy/firefly-ios-releases/main/icons/magicflashlight.png",
+      "tintColor": "#FFD166",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-21T16:13:03+08:00",
+          "localizedDescription": "首个 iOS / iPadOS 通用版本：新增 AI 绘制实体手电筒与可拨动开关互动、柔和体积光束、10大绘本场景与中英双语启蒙",
+          "downloadURL": "https://github.com/thebigboy/firefly-ios-releases/releases/download/magicflashlight-v1.0.0-b1/MagicFlashlight.ipa",
+          "size": 5901172,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于家长在“我家寻宝”中拍摄家中物品或家人照片，仅供本地离线游玩使用。",
+          "NSPhotoLibraryUsageDescription": "用于家长在“我家寻宝”中从相册选取照片，仅供本地离线游玩使用。",
+          "NSMicrophoneUsageDescription": "用于家长在“我家寻宝”中录制 3 秒专属陪伴语音，仅供本地离线播放使用。"
+        }
+      }
+    },
+    {
+      "name": "宝宝快看",
+      "bundleIdentifier": "cn.firefly.BabyLook",
+      "developerName": "王震",
+      "subtitle": "2–6 岁厚涂水粉双语认知绘本",
+      "localizedDescription": "纯离线内置 334 张厚涂水粉认知插画与中英文甜美主播伴读，支持短词/整句、循环跟读、变速不变调、昼夜护眼模式，适配 iPhone 与 iPad 全屏横屏。",
+      "iconURL": "https://raw.githubusercontent.com/thebigboy/firefly-ios-releases/main/icons/babylook.png",
+      "tintColor": "#F28B50",
+      "category": "education",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-21T13:28:12+08:00",
+          "localizedDescription": "首发 iOS/iPadOS 通用横屏版本：334 张厚涂水粉双语认知绘本，支持甜美主播伴读、变速不变调、循环跟读、昼夜圆形动画与实时进度条。",
+          "downloadURL": "https://github.com/thebigboy/babylook-ios-releases/releases/download/v1.0.0-b1/BabyLook.ipa",
+          "size": 64443521,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "水果切切切",
+      "bundleIdentifier": "cn.firefly.ChopFruit",
+      "developerName": "王震",
+      "subtitle": "5大模式 · 5款被动刀刃 · 西瓜王Boss与同屏1v1",
+      "localizedDescription": "支持经典/街机/禅/每日种子/同屏1v1五大模式，多指贝塞尔刀光、双轨自适应音效、连切石榴、暗夜霓虹与巨型西瓜王Boss，完美适配 iPhone 与 iPad 横屏。",
+      "iconURL": "https://raw.githubusercontent.com/thebigboy/firefly-ios-releases/main/icons/chopfruit.png",
+      "tintColor": "#FFD166",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-12-21T14:55:27+08:00",
+          "localizedDescription": "修复游戏中 HUD 计分板与暂停按钮垂直居中问题，正确固定在屏幕左上角与右上角。",
+          "downloadURL": "https://github.com/thebigboy/chopfruit-ios-releases/releases/download/v1.0.0-b2/ChopFruit.ipa",
+          "size": 7260204,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-21T14:32:11+08:00",
+          "localizedDescription": "首发 iOS/iPadOS 通用横屏版本：5大模式、5款被动刀刃、连切石榴、暗夜霓虹与巨型西瓜王Boss，支持多指贝塞尔刀光与高光海报分享。",
+          "downloadURL": "https://github.com/thebigboy/chopfruit-ios-releases/releases/download/v1.0.0-b1/ChopFruit.ipa",
+          "size": 7259879,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
