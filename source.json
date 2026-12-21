@@ -19,6 +19,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-12-21T16:28:47+08:00",
+          "localizedDescription": "升级实体手电筒支持 360° 全方向自由旋转与底部照射：拖到屏幕下方时手电筒自动上移并朝下照亮底部物体，同时支持按住灯头 360° 旋转和拖动机身转向。",
+          "downloadURL": "https://github.com/thebigboy/firefly-ios-releases/releases/download/magicflashlight-v1.0.0-b2/MagicFlashlight.ipa",
+          "size": 5903034,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-12-21T16:13:03+08:00",
           "localizedDescription": "首个 iOS / iPadOS 通用版本：新增 AI 绘制实体手电筒与可拨动开关互动、柔和体积光束、10大绘本场景与中英双语启蒙",
